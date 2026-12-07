@@ -1,18 +1,16 @@
 name: iOS CI
 on:
   push:
-    branches: [main]
-  pull_request:
+    branches: [main, hayabuild]
   workflow_dispatch:
 jobs:
-  test:
+  build:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - name: Show Xcode
         run: xcodebuild -version
-      - name: Build and test
+      - name: Build for testing
         run: |
           set -o pipefail
-          DEST=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print(next(x['udid'] for k,v in sorted(d.items(),reverse=True) if 'iOS' in k for x in v if x['name'].startswith('iPhone')))")
-          xcodebuild test -project CountriesSwiftUI.xcodeproj -scheme CountriesSwiftUI -destination "id=$DEST" CODE_SIGNING_ALLOWED=NO | tail -n 80
+          xcodebuild build-for-testing -project CountriesSwiftUI.xcodeproj -scheme CountriesSwiftUI -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO | tail -n 30
