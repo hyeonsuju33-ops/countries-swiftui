@@ -1,0 +1,14 @@
+.github/workflows/ios.yml
+  h_e90f0321dd544b 4,7,10-13,18,21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2914b19354a9ee504b5920a0af5d6a69246b22d7",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
