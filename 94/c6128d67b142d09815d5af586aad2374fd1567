@@ -1,0 +1,166 @@
+.github/FUNDING.yml
+  h_e90f0321dd544b 1-2
+.github/workflows/ios.yml
+  h_e90f0321dd544b 1-18
+.gitignore
+  h_e90f0321dd544b 1-58
+.swiftlint.yml
+  h_e90f0321dd544b 1-36
+.travis.yml
+  h_e90f0321dd544b 1-9
+CountriesSwiftUI.xcodeproj/project.pbxproj
+  h_e90f0321dd544b 1-509
+CountriesSwiftUI.xcodeproj/xcshareddata/xcschemes/CountriesSwiftUI.xcscheme
+  h_e90f0321dd544b 1-91
+CountriesSwiftUI/Core/App.swift
+  h_e90f0321dd544b 1-50
+CountriesSwiftUI/Core/AppDelegate.swift
+  h_e90f0321dd544b 1-73
+CountriesSwiftUI/Core/AppState.swift
+  h_e90f0321dd544b 1-50
+CountriesSwiftUI/Core/DeepLinksHandler.swift
+  h_e90f0321dd544b 1-69
+CountriesSwiftUI/Core/PushNotificationsHandler.swift
+  h_e90f0321dd544b 1-53
+CountriesSwiftUI/Core/SystemEventsHandler.swift
+  h_e90f0321dd544b 1-114
+CountriesSwiftUI/DependencyInjection/AppEnvironment.swift
+  h_e90f0321dd544b 1-112
+CountriesSwiftUI/DependencyInjection/DIContainer.swift
+  h_e90f0321dd544b 1-58
+CountriesSwiftUI/Interactors/CountriesInteractor.swift
+  h_e90f0321dd544b 1-48
+CountriesSwiftUI/Interactors/ImagesInteractor.swift
+  h_e90f0321dd544b 1-38
+CountriesSwiftUI/Interactors/UserPermissionsInteractor.swift
+  h_e90f0321dd544b 1-129
+CountriesSwiftUI/Repositories/Database/CountriesDBRepository.swift
+  h_e90f0321dd544b 1-73
+CountriesSwiftUI/Repositories/Database/ModelContainer.swift
+  h_e90f0321dd544b 1-31
+CountriesSwiftUI/Repositories/Models/AppSchema.swift
+  h_e90f0321dd544b 1-23
+CountriesSwiftUI/Repositories/Models/Country.swift
+  h_e90f0321dd544b 1-84
+CountriesSwiftUI/Repositories/Models/CountryCurrency.swift
+  h_e90f0321dd544b 1-36
+CountriesSwiftUI/Repositories/Models/CountryDetails.swift
+  h_e90f0321dd544b 1-38
+CountriesSwiftUI/Repositories/Models/MockedData.swift
+  h_e90f0321dd544b 1-45
+CountriesSwiftUI/Repositories/WebAPI/CountriesWebRepository.swift
+  h_e90f0321dd544b 1-70
+CountriesSwiftUI/Repositories/WebAPI/ImagesWebRepository.swift
+  h_e90f0321dd544b 1-34
+CountriesSwiftUI/Repositories/WebAPI/PushTokenWebRepository.swift
+  h_e90f0321dd544b 1-29
+CountriesSwiftUI/Repositories/WebAPI/WebRepository.swift
+  h_e90f0321dd544b 1-88
+CountriesSwiftUI/Resources/Assets.xcassets/AccentColor.colorset/Contents.json
+  h_e90f0321dd544b 1-11
+CountriesSwiftUI/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json
+  h_e90f0321dd544b 1-35
+CountriesSwiftUI/Resources/Assets.xcassets/Contents.json
+  h_e90f0321dd544b 1-6
+CountriesSwiftUI/Resources/Localizable.xcstrings
+  h_e90f0321dd544b 1-345
+"CountriesSwiftUI/Resources/Preview Assets.xcassets/Contents.json"
+  h_e90f0321dd544b 1-6
+CountriesSwiftUI/UI/Common/ErrorView.swift
+  h_e90f0321dd544b 1-32
+CountriesSwiftUI/UI/Common/ImageView.swift
+  h_e90f0321dd544b 1-86
+CountriesSwiftUI/UI/Common/Query+Search.swift
+  h_e90f0321dd544b 1-62
+CountriesSwiftUI/UI/CountriesList/CountriesListView.swift
+  h_e90f0321dd544b 1-179
+CountriesSwiftUI/UI/CountriesList/CountryCell.swift
+  h_e90f0321dd544b 1-26
+CountriesSwiftUI/UI/CountriesList/LocaleReader.swift
+  h_e90f0321dd544b 1-38
+CountriesSwiftUI/UI/CountryDetails/CountryDetailsView.swift
+  h_e90f0321dd544b 1-212
+CountriesSwiftUI/UI/CountryDetails/DetailRow.swift
+  h_e90f0321dd544b 1-40
+CountriesSwiftUI/UI/CountryDetails/ModalFlagView.swift
+  h_e90f0321dd544b 1-45
+CountriesSwiftUI/UI/RootViewModifier.swift
+  h_e90f0321dd544b 1-31
+CountriesSwiftUI/Utilities/CancelBag.swift
+  h_e90f0321dd544b 1-35
+CountriesSwiftUI/Utilities/Helpers.swift
+  h_e90f0321dd544b 1-59
+CountriesSwiftUI/Utilities/Loadable.swift
+  h_e90f0321dd544b 1-128
+CountriesSwiftUI/Utilities/Store.swift
+  h_e90f0321dd544b 1-62
+LICENSE
+  h_e90f0321dd544b 1-21
+Package.swift
+  h_e90f0321dd544b 1-52
+README.md
+  h_e90f0321dd544b 1-75
+UnitTests/Mocks/Interactors/CountriesInteractorTests.swift
+  h_e90f0321dd544b 1-262
+UnitTests/Mocks/Interactors/ImagesInteractorTests.swift
+  h_e90f0321dd544b 1-95
+UnitTests/Mocks/Interactors/UserPermissionsInteractorTests.swift
+  h_e90f0321dd544b 1-114
+UnitTests/Mocks/Mock.swift
+  h_e90f0321dd544b 1-54
+UnitTests/Mocks/MockedDBRepositories.swift
+  h_e90f0321dd544b 1-54
+UnitTests/Mocks/MockedInteractors.swift
+  h_e90f0321dd544b 1-103
+UnitTests/Mocks/MockedSystemEventsHandler.swift
+  h_e90f0321dd544b 1-71
+UnitTests/Mocks/MockedSystemPermissions.swift
+  h_e90f0321dd544b 1-42
+UnitTests/Mocks/MockedWebRepositories.swift
+  h_e90f0321dd544b 1-77
+UnitTests/Mocks/NetworkMocking/MockedResponse.swift
+  h_e90f0321dd544b 1-70
+UnitTests/Mocks/NetworkMocking/RequestMocking.swift
+  h_e90f0321dd544b 1-111
+UnitTests/Repositories/CountriesDBRepositoryTests.swift
+  h_e90f0321dd544b 1-52
+UnitTests/Repositories/CountriesWebRepositoryTests.swift
+  h_e90f0321dd544b 1-61
+UnitTests/Repositories/ImageWebRepositoryTests.swift
+  h_e90f0321dd544b 1-50
+UnitTests/Repositories/PushTokenWebRepositoryTests.swift
+  h_e90f0321dd544b 1-21
+UnitTests/Repositories/WebRepositoryTests.swift
+  h_e90f0321dd544b 1-145
+UnitTests/System/DeepLinksHandlerTests.swift
+  h_e90f0321dd544b 1-58
+UnitTests/System/PushNotificationsHandlerTests.swift
+  h_e90f0321dd544b 1-50
+UnitTests/TestHelpers.swift
+  h_e90f0321dd544b 1-91
+UnitTests/UI/CountriesListTests.swift
+  h_e90f0321dd544b 1-178
+UnitTests/UI/DeepLinkUITests.swift
+  h_e90f0321dd544b 1-103
+UnitTests/UI/ImageViewTests.swift
+  h_e90f0321dd544b 1-80
+UnitTests/UI/ModalFlagViewTests.swift
+  h_e90f0321dd544b 1-57
+UnitTests/UI/RootViewAppearanceTests.swift
+  h_e90f0321dd544b 1-45
+UnitTests/Utilities/HelpersTests.swift
+  h_e90f0321dd544b 1-36
+UnitTests/Utilities/LoadableTests.swift
+  h_e90f0321dd544b 1-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "94c6128d67b142d09815d5af586aad2374fd1567",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
