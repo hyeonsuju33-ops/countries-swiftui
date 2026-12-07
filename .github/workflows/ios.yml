@@ -4,8 +4,13 @@ on:
     branches: [main, hayabuild]
   workflow_dispatch:
 jobs:
+<<<<<<< HEAD
+  test:
+    runs-on: hayabuild-macos
+=======
   build:
-    runs-on: macos-latest
+    runs-on: hayabuild-macos
+>>>>>>> main
     steps:
       - uses: actions/checkout@v4
       - name: Show Xcode
